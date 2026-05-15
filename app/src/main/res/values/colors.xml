@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="sandal_dark">#4A2C0A</color>
+    <color name="sandal_mid">#7B4A1E</color>
+    <color name="sandal_light">#C8864B</color>
+    <color name="sandal_cream">#FDF6EC</color>
+    <color name="forest_green">#2E7D32</color>
+    <color name="heartwood_gold">#D4A017</color>
+</resources>
